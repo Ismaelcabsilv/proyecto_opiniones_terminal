@@ -1,0 +1,4 @@
+﻿codigo_cliente,codigo_producto,codigo_fuente,sitio_web,fecha_resena,rating,titulo,texto,sentimiento
+CLI_001,PROD_001,FNT_WEB,ejemplo.com,2026-02-24,4.8,Top,Me encantaron los bajos,positivo
+CLI_002,PROD_002,FNT_WEB,ejemplo.com,24/02/2026,4.2,Bueno,Lo recomiendo para escribir,positivo
+CLI_003,PROD_003,FNT_WEB,ejemplo.com,2026/02/25,2.5,Regular,Se desconecta a veces,negativo

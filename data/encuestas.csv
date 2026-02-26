@@ -1,0 +1,4 @@
+﻿codigo_cliente,codigo_producto,codigo_fuente,fecha_encuesta,puntuacion,comentario
+CLI_001,PROD_001,FNT_SURV,2026-02-22,5,Excelente calidad
+CLI_002,PROD_002,FNT_SURV,22/02/2026,4,Me gustó pero es ruidoso
+CLI_003,PROD_003,FNT_SURV,2026/02/23,3,"Normal, esperaba más"

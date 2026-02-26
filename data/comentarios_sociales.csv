@@ -1,0 +1,4 @@
+﻿codigo_cliente,codigo_producto,codigo_fuente,red_social,usuario_red,fecha_publicacion,texto,sentimiento,likes
+CLI_001,PROD_001,FNT_IG,Instagram,@anap,2026-02-23,Los auriculares suenan durísimo y nítido,positivo,25
+CLI_002,PROD_002,FNT_IG,Instagram,@carlosg,23/02/2026,El teclado está duro pero buenísimo,positivo,18
+CLI_003,PROD_003,FNT_IG,Instagram,@laurad,2026/02/24,El mouse a veces falla,negativo,3

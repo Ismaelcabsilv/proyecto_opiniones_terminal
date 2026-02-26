@@ -1,0 +1,75 @@
+﻿erDiagram
+    FUENTES_DATOS ||--o{ ENCUESTAS : origen
+    FUENTES_DATOS ||--o{ COMENTARIOS_SOCIALES : origen
+    FUENTES_DATOS ||--o{ RESENAS_WEB : origen
+    CLIENTES ||--o{ ENCUESTAS : responde
+    PRODUCTOS ||--o{ ENCUESTAS : evalua
+    CLIENTES ||--o{ COMENTARIOS_SOCIALES : publica
+    PRODUCTOS ||--o{ COMENTARIOS_SOCIALES : menciona
+    CLIENTES ||--o{ RESENAS_WEB : redacta
+    PRODUCTOS ||--o{ RESENAS_WEB : califica
+
+    FUENTES_DATOS {
+        int id_fuente PK
+        string codigo_fuente UK
+        string nombre_fuente
+        string tipo_fuente
+        string url_fuente
+        string descripcion
+    }
+
+    PRODUCTOS {
+        int id_producto PK
+        string codigo_producto UK
+        string nombre_producto
+        string categoria
+        float precio
+        string moneda
+        datetime fecha_registro
+    }
+
+    CLIENTES {
+        int id_cliente PK
+        string codigo_cliente UK
+        string nombre_cliente
+        string email
+        string pais
+        string ciudad
+        datetime fecha_registro
+    }
+
+    ENCUESTAS {
+        int id_encuesta PK
+        int id_cliente FK
+        int id_producto FK
+        int id_fuente FK
+        datetime fecha_encuesta
+        int puntuacion
+        string comentario
+    }
+
+    COMENTARIOS_SOCIALES {
+        int id_comentario_social PK
+        int id_cliente FK
+        int id_producto FK
+        int id_fuente FK
+        string red_social
+        string usuario_red
+        datetime fecha_publicacion
+        string texto
+        string sentimiento
+        int likes
+    }
+
+    RESENAS_WEB {
+        int id_resena PK
+        int id_cliente FK
+        int id_producto FK
+        int id_fuente FK
+        string sitio_web
+        datetime fecha_resena
+        float rating
+        string titulo
+        string texto
+        string sentimiento
+    }

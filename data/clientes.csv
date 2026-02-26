@@ -1,0 +1,4 @@
+﻿codigo_cliente,nombre_cliente,email,pais,ciudad,fecha_registro
+CLI_001,Ana Pérez,ana@example.com,DO,Santo Domingo,2026-02-18
+CLI_002,Carlos Gómez,carlos@example.com,DO,Santiago,18/02/2026
+CLI_003,Laura Díaz,laura@example.com,DO,La Vega,2026/02/19
